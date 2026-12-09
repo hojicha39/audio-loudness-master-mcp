@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.hojicha39/audio-loudness-master-mcp",
+  "title": "Audio Loudness Normalizer (EBU R128) & Silence Trimmer",
+  "description": "Two-pass FFmpeg EBU R128 loudness mastering (-14/-16/-23 LUFS), silence trimming & export.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/hojicha39/audio-loudness-master-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://hojicha39.github.io/audio-loudness-master-mcp/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://alpery-mcp-gateway.hojicha39.workers.dev/mcp/audio-master"
+    }
+  ]
+}
