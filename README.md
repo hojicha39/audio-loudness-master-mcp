@@ -32,3 +32,5 @@ claude mcp add --transport http audio-loudness-master "https://mcp.apify.com/?to
 - **Two-Pass Linear Loudnorm + Verification:** measures before/after Integrated LUFS and True Peak dBTP with verified `compliant: true/false`.
 - **Dead-Air Silence Trimmer + Voice Cleanup:** strips awkward pauses while preserving natural breath padding (`keepPaddingSec`) + optional `light`/`medium`/`strong` highpass/denoise/compressor cleanup.
 - **Multi-Format Export:** `mp3`, `wav`, `m4a`, `opus`, `flac`, and `mp4_video_copy` (remasters MP4 audio without re-encoding video!).
+
+- **Glama Connector:** https://glama.ai/mcp/connectors/com.apify.mcp/audio-loudness-normalizer-ebu-r128-silence-trimmer-and-master
