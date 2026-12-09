@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "audio-loudness-master": {
+      "url": "https://mcp.apify.com/?tools=alpery/audio-loudness-master-mcp"
+    }
+  }
+}
