@@ -3,6 +3,8 @@
 [![Apify Store](https://img.shields.io/badge/Apify%20Store-Published-00C853?logo=apify)](https://apify.com/alpery/audio-loudness-master-mcp)
 [![MCP Remote](https://img.shields.io/badge/MCP-Streamable%20HTTP-blue)](https://mcp.apify.com/?tools=alpery/audio-loudness-master-mcp)
 [![License: MIT](https://img.shields.io/badge/Docs%20License-MIT-yellow.svg)](LICENSE)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-hojicha39-audio-loudness-master-mcp-2dd715bc/badge.svg)](https://www.tensorblock.co/mcp/servers/github-hojicha39-audio-loudness-master-mcp-2dd715bc)
+
 
 Deterministic **FFmpeg Two-Pass EBU R128 Audio Loudness Normalizer (LUFS / True Peak), Dead-Air Silence Trimmer, Voice Cleanup & Multi-Format Delivery Exporter** exposed as a hosted remote **Model Context Protocol (MCP)** server and REST API on Apify.
 
